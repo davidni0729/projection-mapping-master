@@ -1,0 +1,55 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Projection Mapping Master">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0e18"/>
+      <stop offset="1" stop-color="#05070d"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#bfe9ff" stop-opacity="0.0"/>
+      <stop offset="1" stop-color="#bfe9ff" stop-opacity="0.10"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+
+  <polygon points="120,40 250,40 470,360 -40,360" fill="url(#beam)"/>
+  <circle cx="150" cy="60" r="10" fill="#cfeefc"/>
+  <circle cx="150" cy="60" r="20" fill="#cfeefc" opacity="0.18"/>
+
+  <g transform="translate(150,90)">
+    <polygon points="0,80 110,55 110,235 0,250" fill="#0e1622"/>
+    <polygon points="110,55 250,80 250,250 110,235" fill="#121d2c"/>
+    <polygon points="0,80 110,30 250,80 110,55" fill="#16243a"/>
+    <g stroke="#7fe3da" stroke-width="2" fill="none" opacity="0.9">
+      <polyline points="0,80 110,55 110,235 0,250 0,80"/>
+      <polyline points="110,55 250,80 250,250 110,235"/>
+      <polyline points="0,80 110,30 250,80"/>
+      <line x1="110" y1="30" x2="110" y2="55"/>
+    </g>
+    <g stroke="#f6d27a" stroke-width="1.5" opacity="0.85">
+      <line x1="28" y1="110" x2="28" y2="150"/>
+      <line x1="60" y1="120" x2="60" y2="160"/>
+      <line x1="150" y1="118" x2="150" y2="158"/>
+      <line x1="200" y1="128" x2="200" y2="168"/>
+    </g>
+    <circle cx="44" cy="180" r="9" fill="none" stroke="#bfe9ff" stroke-width="2"/>
+    <g fill="#cfeefc">
+      <circle cx="110" cy="45" r="2.5"/><circle cx="180" cy="70" r="2"/><circle cx="60" cy="92" r="2"/>
+      <circle cx="230" cy="120" r="2"/><circle cx="20" cy="120" r="1.8"/>
+    </g>
+  </g>
+
+  <text x="470" y="150" font-family="'Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="700" fill="#f4f8ff" letter-spacing="1">Projection Mapping Master</text>
+  <text x="472" y="196" font-family="'PingFang TC','Microsoft JhengHei',sans-serif" font-size="30" font-weight="500" fill="#7fe3da" letter-spacing="6">光 雕 投 影 大 師</text>
+  <text x="472" y="240" font-family="'Helvetica Neue',Arial,sans-serif" font-size="19" fill="#9fb2c9">From zero to a projectable piece — one guided step at a time.</text>
+  <text x="472" y="270" font-family="'PingFang TC','Microsoft JhengHei',sans-serif" font-size="17" fill="#7e90a6">從零基礎，一步一步帶你完成一支真正能投影的光雕作品。</text>
+
+  <g transform="translate(472,300)" font-family="'Helvetica Neue',Arial,sans-serif" font-size="13" fill="#cfeefc">
+    <rect x="0" y="0" width="150" height="26" rx="13" fill="#13202f" stroke="#2b3d52"/>
+    <text x="16" y="17">① concept · 觀念</text>
+    <rect x="162" y="0" width="160" height="26" rx="13" fill="#13202f" stroke="#2b3d52"/>
+    <text x="178" y="17">② engineering · 工程</text>
+    <rect x="334" y="0" width="180" height="26" rx="13" fill="#13202f" stroke="#2b3d52"/>
+    <text x="350" y="17">③ 5-step build · 五步實作</text>
+  </g>
+</svg>
